@@ -6,6 +6,8 @@ This repository is the React frontend for MathLingo. It will serve multiple-choi
 
 ## Current Status
 
+TODO: Plan Cloud Deployment options. See [docs/cloud-deployment-options.md](docs/cloud-deployment-options.md).
+
 This project is currently in the version 1.0 release-review phase.
 
 The codebase started from the React + Vite scaffold:
