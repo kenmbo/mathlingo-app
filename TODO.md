@@ -19,18 +19,7 @@ The initial roadmap targets the version 1.0 quiz experience:
 
 ## Current Focus
 
-Current: Milestone 17: Version 1.0 Release Review
-
-Status: Complete
-
-Next: Milestone 17: Version 1.0 Release Review
-
-Note: The version 1.0 frontend release review is complete. The live local
-backend happy path, desktop and mobile layouts, keyboard-only flow, empty
-state, error state, production preview, validation commands, starter-content
-searches, API contract review, architecture review, and secret checks were
-completed. No version 1.0 frontend release blockers were found.
-
+Server focus
 
 ---
 
